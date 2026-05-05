@@ -1,0 +1,11 @@
+Algoritmo ComidasSemana
+Dias -> 0
+------------------------------------------
+Repetir (hasta 7 dias)
+	I1"Elegir aleatoriamente primer plato"
+	I2"Elegir aleatoriamente segundo plato"
+	I3"Elegir aleatoriamente postre"
+	Dias -> Dias +1
+FinRepetir
+
+FinAlgoritmo

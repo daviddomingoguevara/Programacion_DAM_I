@@ -1,0 +1,7 @@
+Algoritmo ColaClientes
+Repetir mientras haya clientes
+    Repetir mientras haya productos
+    Introducir productos
+    FinRepetir
+    
+FinRepetir

@@ -1,0 +1,5 @@
+AlgoritmoSuma
+Introducir sumando A 
+Introducir sumando B 
+resultado -> a + b
+Mostrar resultado

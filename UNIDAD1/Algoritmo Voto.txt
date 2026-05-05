@@ -1,0 +1,8 @@
+Algoritmo Voto
+//Una persona puede votar si tiene 18 o más años
+Introduce la edad de la persona en años E
+    Si E >= 18 
+        Mostrar "La persona puede votar"
+    Si no 
+        Mostrar "La persona no puede votar"
+FinAlgoritmo

@@ -1,0 +1,8 @@
+Algoritmo NumeroPositivo
+Introduce un numnero A
+    Si A > 0 -> "El numero es positivo"
+    Si no 
+     Si A = 0 "El numero es 0"
+     Si no "El numero es negativo"
+FinAlgoritmo
+
